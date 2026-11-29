@@ -28,6 +28,4 @@ Thumbs.db
 # Logs and temporary files
 *.log
 *.tmp
-*.bak__pycache__/
-*.pyc
-.env
+*.bak
